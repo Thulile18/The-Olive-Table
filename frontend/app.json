@@ -1,15 +1,16 @@
 {
   "expo": {
-    "name": "restaurant-app",
-    "slug": "restaurant-app",
+    "name": "The Olive Table",
+    "slug": "the-olive-table",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "orientation": "default",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.theolivetable.restaurant"
     },
     "android": {
+      "package": "com.theolivetable.restaurant",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -20,6 +21,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
   }
 }
